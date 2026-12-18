@@ -23,14 +23,31 @@ namespace TwelveDaysTask
             Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
             for (int i = day; i > 0; i--)
             {
-               Console.WriteLine($"{i} {gifts[i-1]}");
-            }    
-           
+                Console.WriteLine($"{i} {gifts[i - 1]}");
+            }
+            Console.WriteLine();
+            int ChristmasDay = Convert.ToInt32(1);
+            Console.WriteLine("Now for the full song!!");
+            Console.WriteLine();
+            for (int i = 12; i > 0; i--)
+            {
+                Console.WriteLine("On the, " + ChristmasDay + " day of christmas my true love sent to me:");
+                for (int j = ChristmasDay; j > 0; j--)
+                {
+                    Console.WriteLine($"{j} {gifts[j-1]}");
+                }
+                Console.WriteLine();
+                ChristmasDay = ChristmasDay + 1;
+            }
+
+
+
 
             // Extension
             //Create a game so that the program asks the user which day a given gift is from and keep going until all the correct presents have been guessed
             //Create a scoring system so that if the person guesses all right first time, they get a perfect score, but it penalises them each time they get a guess wrong
             //Adapt your program so that the user has a choice at the start of which task they would like to do
+
 
 
         }
